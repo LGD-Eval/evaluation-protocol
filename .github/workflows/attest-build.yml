@@ -14,16 +14,16 @@ jobs:
   attest:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
       - name: 生成被证对象（本源 zip）
         run: |
           git archive --format=zip --prefix=evaluation-protocol/ -o subject.zip HEAD
           sha256sum subject.zip | tee subject.sha256
       - name: 生成构建来源证明（SLSA build provenance，Sigstore 签名）
-        uses: actions/attest-build-provenance@v2
+        uses: actions/attest-build-provenance@e8998f949152b193b063cb0ec769d69d929409be  # v2
         with:
           subject-path: subject.zip
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02  # v4
         with:
           name: subject-zip
           path: subject.zip
