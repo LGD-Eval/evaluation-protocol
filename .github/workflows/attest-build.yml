@@ -23,7 +23,7 @@ jobs:
         uses: actions/attest-build-provenance@v2
         with:
           subject-path: subject.zip
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: subject-zip
           path: subject.zip
