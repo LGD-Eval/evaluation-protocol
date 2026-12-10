@@ -4,7 +4,7 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/attest-build.yml':
-        - 'actions/attest-build-provenance@e8998f949152b193b063cb0ec769d69d929409be'
+        - 'actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8'
         - 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262'
         - 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02'
     '.github/workflows/auto-eval.yml':
@@ -36,22 +36,16 @@ workflows:
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3'
 dependencies:
-    'actions/attest-build-provenance@1176ef556905f349f669722abf30bce1a6e16e01':
-        ref: 'predicate@1.1.5'
-        commit: 'sha1-1176ef556905f349f669722abf30bce1a6e16e01'
-        owner_id: 44036562
-        repo_id: 760702757
-    'actions/attest-build-provenance@e8998f949152b193b063cb0ec769d69d929409be':
-        ref: 'v2'
-        commit: 'sha1-e8998f949152b193b063cb0ec769d69d929409be'
+    'actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8':
+        ref: 'v4.2.2'
+        commit: 'sha1-4d101475d8b20a2381f78447822ac1eab6504dd8'
         owner_id: 44036562
         repo_id: 760702757
         uses:
-            - 'actions/attest-build-provenance@1176ef556905f349f669722abf30bce1a6e16e01'
-            - 'actions/attest@ce27ba3b4a9a139d9a20a4a07d69fabb52f1e5bc'
-    'actions/attest@ce27ba3b4a9a139d9a20a4a07d69fabb52f1e5bc':
-        ref: 'v2.4.0'
-        commit: 'sha1-ce27ba3b4a9a139d9a20a4a07d69fabb52f1e5bc'
+            - 'actions/attest@508db95dd578ae2727ebd6217d5ba78e4fbda05d'
+    'actions/attest@508db95dd578ae2727ebd6217d5ba78e4fbda05d':
+        ref: 'v4.2.1'
+        commit: 'sha1-508db95dd578ae2727ebd6217d5ba78e4fbda05d'
         owner_id: 44036562
         repo_id: 760701061
     'actions/checkout@11d5960a326750d5838078e36cf38b85af677262':
