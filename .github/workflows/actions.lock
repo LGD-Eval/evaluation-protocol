@@ -20,7 +20,7 @@ workflows:
         - 'actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3'
     '.github/workflows/repro-check.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
-        - 'actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020'
+        - 'actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
         - 'actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0'
     '.github/workflows/scanner-gate.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
@@ -58,9 +58,9 @@ dependencies:
         commit: 'sha1-3a2844b7e9c422d3c10d287c895573f7108da1b3'
         owner_id: 44036562
         repo_id: 205262760
-    'actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020':
-        ref: 'v4'
-        commit: 'sha1-49933ea5288caeca8642d1e84afbd3f7d6820020'
+    'actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce':
+        ref: 'v7.2.0'
+        commit: 'sha1-8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
         owner_id: 44036562
         repo_id: 189476904
     'actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0':
